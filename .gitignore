@@ -65,7 +65,7 @@ $RECYCLE.BIN/
 # Logs and databases
 ############################
 
-.tmp
+# .tmp
 *.log
 *.sql
 *.sqlite
@@ -121,10 +121,10 @@ coverage
 # Strapi
 ############################
 
-.env
+# .env
 license.txt
 exports
-.strapi
+# .strapi
 dist
 build
 .strapi-updater.json
